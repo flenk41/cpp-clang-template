@@ -1,7 +1,5 @@
 ```
 This is C++ Template Repositories use onli VS CODE
-
-```
 S T E P 1 _________________________________________
 DOWNLOAD - https://cmake.org/
 DOWNLOAD - https://github.com/ninja-build/ninja
@@ -43,4 +41,8 @@ S T E P 3 --------------------------------------
 WIN + R 
 CMD 
 new_cpp.bat
+
+
+```
+
 
