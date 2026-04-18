@@ -5,6 +5,10 @@ DOWNLOAD - https://cmake.org/
 DOWNLOAD - https://github.com/ninja-build/ninja
 DOWNLOAD - https://github.com/llvm/llvm-project
 
+cmd -> winget install kitware.cmake       |
+       winget install llvm.llvm           | <----------IF YOU INSTALL USE CMD -> SKIP 1,2,3,4,5,6
+       winget install ninja-build.ninja   |
+
 1) win + r
 2) sysdm.cpl
 3) additionally
